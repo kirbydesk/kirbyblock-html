@@ -1,0 +1,28 @@
+{
+	"name": "kirbydesk/kirbyblock-html",
+	"version": "2.0.0",
+	"description": "HTML Block for Kirby CMS",
+	"type": "kirby-plugin",
+	"keywords": [
+		"kirby",
+		"kirby-plugin"
+	],
+	"license": "proprietary",
+	"homepage": "https://github.com/kirbydesk/kirbyblock-html",
+	"authors": [
+		{
+			"name": "Christian Fickinger",
+			"email": "hello@kirbydesk.com",
+			"homepage": "https://kirbydesk.com"
+		}
+	],
+	"extra": {
+		"installer-name": "kirbyblock-html"
+	},
+	"require": {
+		"getkirby/cms": "^6.0",
+		"getkirby/composer-installer": "^1.2",
+		"kirbydesk/kirby-pagewizard": "^2.0",
+		"kirbydesk/kirby-projectwizard": "^2.0"
+	}
+}
