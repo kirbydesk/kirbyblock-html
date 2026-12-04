@@ -1,6 +1,6 @@
 {
 	"name": "kirbydesk/kirbyblock-html",
-	"version": "2.0.0",
+	"version": "1.0.0",
 	"description": "HTML Block for Kirby CMS",
 	"type": "kirby-plugin",
 	"keywords": [
@@ -20,9 +20,9 @@
 		"installer-name": "kirbyblock-html"
 	},
 	"require": {
-		"getkirby/cms": "^6.0",
+		"getkirby/cms": "^5.0",
 		"getkirby/composer-installer": "^1.2",
-		"kirbydesk/kirby-pagewizard": "^2.0",
-		"kirbydesk/kirby-projectwizard": "^2.0"
+		"kirbydesk/kirby-pagewizard": "^1.16",
+		"kirbydesk/kirby-projectwizard": "^1.17"
 	}
 }
